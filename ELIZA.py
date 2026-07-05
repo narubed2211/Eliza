@@ -23,7 +23,6 @@ def eliza_response(user_input):
         # กฎข้อ 4: ดักจับคำว่ากำลังตามหารุ่นไหนอยู่ (Catch-all เฉพาะบริบทการหาของ)
         (
             re.compile(r".*\blooking for\s+(.+)", re.IGNORECASE),
-            # .title() จะทำให้อักษรตัวแรกของแต่ละคำเป็นตัวพิมพ์ใหญ่ (เช่น air jordan -> Air Jordan)
             lambda m: f"Ah, {m.group(1).title()}! That's a great choice. Let me find that for you."
         )
     ]
